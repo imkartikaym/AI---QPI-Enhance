@@ -1,1 +1,1 @@
-# AI---QPI-Enhance
+# AI-QPI-Enhance
