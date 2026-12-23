@@ -1,0 +1,6 @@
+.stApp{background:radial-gradient(circle at 75% 0,#16324a,#07111d 60%);color:#e6f1f7}
+[data-testid="stSidebar"]{margin:14px;height:calc(100vh - 28px);border-radius:24px;background:rgba(22,45,66,.6);backdrop-filter:blur(16px);border:1px solid #7fd6e033;box-shadow:0 18px 50px #0008}
+[data-testid="stMetric"],[data-testid="stPlotlyChart"],[data-testid="stTable"]{background:rgba(255,255,255,.05);border:1px solid #ffffff1a;border-radius:16px;padding:12px;backdrop-filter:blur(10px);box-shadow:0 10px 30px #0005}
+[data-testid="stPopover"]{position:fixed;right:24px;bottom:24px;z-index:999;width:auto}
+[data-testid="stPopover"] button{border-radius:999px;background:#7fd6e0;color:#07111d;box-shadow:0 8px 24px #000a}
+.block-container{padding-bottom:6rem}
