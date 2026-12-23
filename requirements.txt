@@ -1,0 +1,9 @@
+numpy
+scipy
+tifffile
+pytest
+scikit-image
+matplotlib
+plotly
+streamlit
+torch
